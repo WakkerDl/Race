@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "A:\\UnityProject\\SimpleRace\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{86E70190-4BEE-BD63-BB0A-BDB185B288CA}|Assembly-CSharp.csproj|a:\\unityproject\\simplerace\\assets\\scripts\\carcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86E70190-4BEE-BD63-BB0A-BDB185B288CA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\carcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86E70190-4BEE-BD63-BB0A-BDB185B288CA}|Assembly-CSharp.csproj|A:\\UnityProject\\SimpleRace\\assets\\scripts\\myengineaudio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86E70190-4BEE-BD63-BB0A-BDB185B288CA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\myengineaudio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86E70190-4BEE-BD63-BB0A-BDB185B288CA}|Assembly-CSharp.csproj|A:\\UnityProject\\SimpleRace\\assets\\scripts\\carsound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86E70190-4BEE-BD63-BB0A-BDB185B288CA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\carsound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86E70190-4BEE-BD63-BB0A-BDB185B288CA}|Assembly-CSharp.csproj|A:\\UnityProject\\SimpleRace\\assets\\scripts\\camera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86E70190-4BEE-BD63-BB0A-BDB185B288CA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\camera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyEngineAudio.cs",
+              "DocumentMoniker": "A:\\UnityProject\\SimpleRace\\Assets\\Scripts\\MyEngineAudio.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MyEngineAudio.cs",
+              "ToolTip": "A:\\UnityProject\\SimpleRace\\Assets\\Scripts\\MyEngineAudio.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MyEngineAudio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T18:27:56.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CarSound.cs",
+              "DocumentMoniker": "A:\\UnityProject\\SimpleRace\\Assets\\Scripts\\CarSound.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CarSound.cs",
+              "ToolTip": "A:\\UnityProject\\SimpleRace\\Assets\\Scripts\\CarSound.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CarSound.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T18:08:40.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Camera.cs",
+              "DocumentMoniker": "A:\\UnityProject\\SimpleRace\\Assets\\Scripts\\Camera.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Camera.cs",
+              "ToolTip": "A:\\UnityProject\\SimpleRace\\Assets\\Scripts\\Camera.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Camera.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T17:34:28.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CarControl.cs",
+              "DocumentMoniker": "A:\\UnityProject\\SimpleRace\\Assets\\Scripts\\CarControl.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CarControl.cs",
+              "ToolTip": "A:\\UnityProject\\SimpleRace\\Assets\\Scripts\\CarControl.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CarControl.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAADwv0MAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T16:50:38.692Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
